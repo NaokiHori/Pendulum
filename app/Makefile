@@ -34,7 +34,7 @@ run:
     -v "${PWD}/src":/app/src:ro \
     -v "${PWD}/output":/app/output \
     $(IMAGE) \
-    cargo run --locked --release --features=$(FEATURES)
+    cargo run --bin pendulum --locked --release --features=$(FEATURES)
 
 fmt:
 	docker run \
